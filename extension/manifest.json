@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "报销助手",
+  "version": "0.4.0",
+  "description": "识别发票并填写学校报销页面",
+  "permissions": ["storage", "sidePanel", "tabs", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": { "default_title": "报销助手" },
+  "side_panel": { "default_path": "panel.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": [""], "js": ["lib.js", "sustc.js"] },
+    { "matches": [""], "js": ["lib.js", "login.js"] }
+  ]
+}

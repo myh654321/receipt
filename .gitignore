@@ -1,0 +1,17 @@
+.receipt-runtime/
+vendor/
+page_records/
+logs/
+uploads/
+settings.json
+information.json
+model.json
+.env
+ocr_settings.json
+__pycache__/
+*.pyc
+model_information
+panel-src/node_modules/
+发票图片与pdf/
+AGENTS.md
+官方文档链接.md
